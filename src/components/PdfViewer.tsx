@@ -298,9 +298,8 @@ export const PdfViewer: React.FC<PdfViewerProps> = ({
             </div>
             <h1>Keep your hands warm. Read hands-free.</h1>
             <p className="empty-subtitle">
-              Upload any local PDF — GK notes, current affairs, banking awareness, or textbooks — and
-              scroll naturally with subtle head tilts. All webcam processing stays 100% inside your
-              browser.
+              Upload any local PDF and scroll naturally with subtle head tilts. All webcam
+              processing stays 100% inside your browser.
             </p>
 
             <div className="empty-actions">
