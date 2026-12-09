@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/camerahud.tsx","./src/components/pdfviewer.tsx","./src/hooks/useheadscroll.ts","./src/types/headscroll.ts","./src/utils/samplepdf.ts"],"version":"5.9.3"}
